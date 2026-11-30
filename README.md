@@ -8,6 +8,8 @@
 
 <p align="center">
   <samp>
+    <a href="https://kei-takahashi.com/">プロフィール・経歴</a> ·
+    <a href="#執筆登壇コード">記事・登壇・コード</a> ·
     <a href="https://zenn.dev/takaha4k">Zenn</a> ·
     <a href="https://qiita.com/takaha4k">Qiita</a> ·
     <a href="https://x.com/takaha4k">X</a> ·
@@ -19,9 +21,9 @@
 Google Cloud を中心とするデータ基盤の設計・開発・運用を軸に、クラウド基盤、Web アプリケーション、画像認識・LLM の活用まで取り組んできました。データの収集・変換、データウェアハウス（DWH）の性能・コスト改善、認証・ネットワーク設計から、本番導入後の運用までを経験しています。
 
 <p align="center">
-  <img src="assets/profile/card-data.svg" width="260" alt="Data Platform：データ収集・変換、DWH の性能・コスト改善、BI 環境の整備" />
-  <img src="assets/profile/card-cloud.svg" width="260" alt="Cloud Infrastructure：認証・ネットワーク、Terraform による構成管理、設計・構築・運用" />
-  <img src="assets/profile/card-ai.svg" width="260" alt="AI &amp; Agents：製造現場の画像検査、機械学習、LLM を組み込んだデータ活用" />
+  <a href="#データ基盤データエンジニアリング"><img src="assets/profile/card-data.svg" width="260" alt="Data Platform：データ収集・変換、DWH の性能・コスト改善、BI 環境の整備" /></a>
+  <a href="#クラウドインフラアーキテクチャ"><img src="assets/profile/card-cloud.svg" width="260" alt="Cloud Infrastructure：認証・ネットワーク、Terraform による構成管理、設計・構築・運用" /></a>
+  <a href="#ai機械学習llm"><img src="assets/profile/card-ai.svg" width="260" alt="AI &amp; Agents：製造現場の画像検査、機械学習、LLM を組み込んだデータ活用" /></a>
 </p>
 
 <p align="center">
@@ -87,15 +89,19 @@ SAP Analytics Cloud・SAP Data Warehouse、Firebase・Supabase・Hasura など�
 | **国家資格** | 基本情報技術者, 応用情報技術者, 技術士補（情報工学） |
 | **その他** | TOEIC 815, LSM / LSPO |
 
-## 執筆
+<a name="執筆"></a>
 
-データ基盤や AI の設計・運用で取り組んだことを、[Zenn](https://zenn.dev/takaha4k)・[Qiita](https://qiita.com/takaha4k) に書いています。
+## 執筆・登壇・コード
 
-| テーマ | ピックアップ記事 |
+データ基盤や AI の設計・運用で取り組んだことを、[Zenn](https://zenn.dev/takaha4k)・[Qiita](https://qiita.com/takaha4k) に書いています。登壇資料は [Speaker Deck](https://speakerdeck.com/takaha4k) で公開しています。
+
+| テーマ | 記事・スライド・コード |
 |---|---|
 | AI・エージェント | [DMM のデータ分析エージェントのセッション管理](https://zenn.dev/dmmdata/articles/agent-platform-session-management) |
 | データ基盤の刷新 | [Managed Airflow Gen 3 への移行](https://zenn.dev/dmmdata/articles/airflow-gen-2-to-3-migration) |
-| データ収集 | [ペタバイト規模の DMM データ基盤で Embulk をやめた話](https://zenn.dev/dmmdata/articles/embulk-to-dlt-migration) |
+| データ収集 | [ペタバイト規模の DMM データ基盤で Embulk をやめた話](https://zenn.dev/dmmdata/articles/embulk-to-dlt-migration) · [移行の手順を紹介したスライド](https://speakerdeck.com/takaha4k/yaku-8-chou-rekodo-o-sasaeru-dmm-deta-kiban-no-embulk-data-career-talk-11) |
+| データ品質 | [「正しいデータ」の条件を AI エージェントと定義する（登壇スライド）](https://speakerdeck.com/takaha4k/dmm-data-ai-summit-26-fall-261118) |
+| ローカル LLM | [複数の LLM が議論すると算数の正答率は上がるか](https://zenn.dev/takaha4k/articles/multiagent-debate-local-llm) · [実験コード](https://github.com/hiyasichuka/multiagent-debate) |
 
 ## Contact
 
