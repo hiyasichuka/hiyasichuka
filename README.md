@@ -1,9 +1,9 @@
-<h1>
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/header-dark.svg" />
     <img src="assets/profile/header-light.svg" width="100%" alt="hiyasichuka" />
   </picture>
-</h1>
+</p>
 
 データエンジニアの**高橋 慶**です。Google Cloud で全社のデータ分析基盤をつくり、データの取り込みから BigQuery のコスト改善まで担当してきました。
 
@@ -13,15 +13,18 @@
 
 ### Embulk から dlt へ、約2,000本のパイプラインを移行する
 
-DMM のデータ基盤で dlt を選んだ理由と、新旧の取り込み処理を並行して動かしながら切り替えた手順をまとめました。 [技術記事](https://zenn.dev/dmmdata/articles/embulk-to-dlt-migration) · [登壇スライド](https://speakerdeck.com/takaha4k/yaku-8-chou-rekodo-o-sasaeru-dmm-deta-kiban-no-embulk-data-career-talk-11)
+DMM のデータ基盤で dlt を選んだ理由と、新旧の取り込み処理を並行して動かしながら切り替えた手順をまとめました。<br>
+[技術記事](https://zenn.dev/dmmdata/articles/embulk-to-dlt-migration) · [登壇スライド](https://speakerdeck.com/takaha4k/yaku-8-chou-rekodo-o-sasaeru-dmm-deta-kiban-no-embulk-data-career-talk-11)
 
 ### 「正しいデータ」の条件をどう決めるか
 
-業務に詳しい人から聞いた「この値はこうあるはず」という条件を、SQL の品質チェックに落とし込む仕組みです。Google ADK でつくったエージェントの動きを紹介しました。 [登壇スライド](https://speakerdeck.com/takaha4k/dmm-data-ai-summit-26-fall-261118)
+業務に詳しい人から聞いた「この値はこうあるはず」という条件を、SQL の品質チェックに落とし込む仕組みです。Google ADK でつくったエージェントの動きを紹介しました。<br>
+[登壇スライド](https://speakerdeck.com/takaha4k/dmm-data-ai-summit-26-fall-261118)
 
 ### ローカル LLM は議論すると正答が増えるか
 
-同じ算数の文章題を、1体で解く場合と3体で議論する場合で比べました。手元で試せる Jupyter Notebook を公開しています。 [実験コード](https://github.com/hiyasichuka/multiagent-debate) · [実験結果と考察](https://zenn.dev/takaha4k/articles/multiagent-debate-local-llm)
+同じ算数の文章題を、1体で解く場合と3体で議論する場合で比べました。手元で試せる Jupyter Notebook を公開しています。<br>
+[実験コード](https://github.com/hiyasichuka/multiagent-debate) · [実験結果と考察](https://zenn.dev/takaha4k/articles/multiagent-debate-local-llm)
 
 ## これまでの仕事
 
